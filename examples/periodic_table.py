@@ -6,7 +6,6 @@ from PIL import Image
 import urllib, io
 import sys
 
-sys.path.append('local/server')
 from streamlit import Notebook, Chart, LineChart, AreaChart, BarChart
 
 with Notebook() as write:
