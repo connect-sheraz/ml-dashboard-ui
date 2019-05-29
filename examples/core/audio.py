@@ -1,7 +1,6 @@
 import streamlit as st
-import urllib
-
+from urllib import request
 
 url = 'https://www.w3schools.com/html/horse.ogg'
-file = urllib.request.urlopen(url).read()
+file = request.urlopen(url).read()
 st.audio(file)
