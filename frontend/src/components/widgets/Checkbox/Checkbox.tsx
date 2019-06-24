@@ -4,7 +4,6 @@
  */
 
 import React from 'react'
-// @ts-ignore
 import { Checkbox as UICheckbox } from 'baseui/checkbox';
 import { Map as ImmutableMap } from 'immutable'
 import { WidgetStateManager } from 'lib/WidgetStateManager'
@@ -34,9 +33,9 @@ class Checkbox extends PureStreamlitElement<Props, State> {
     this.props.widgetMgr.sendUpdateWidgetsMessage()
   }
 
-  private handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+  private handleChange = (e: React.SyntheticEvent<HTMLInputElement>) => {
     const widgetId = this.props.element.get('id')
-    const value = e.target.checked
+    const value = (e.target as HTMLInputElement).checked
 
     console.log(value)
 
