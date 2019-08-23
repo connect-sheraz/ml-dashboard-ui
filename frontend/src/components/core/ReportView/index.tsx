@@ -15,4 +15,4 @@
  * limitations under the License.
  */
 
-export * from './ReportView'
+export { default } from './ReportView'
