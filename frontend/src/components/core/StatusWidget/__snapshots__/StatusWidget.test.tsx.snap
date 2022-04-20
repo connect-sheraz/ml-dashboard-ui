@@ -376,7 +376,7 @@ exports[`Tooltip element renders running img correctly with custom dark backgrou
       "sizes": Object {
         "contentMaxWidth": "46rem",
         "full": "100%",
-        "headerHeight": "3.5rem",
+        "headerHeight": "2.875rem",
         "sidebar": "21rem",
       },
       "spacing": Object {
@@ -784,7 +784,7 @@ exports[`Tooltip element renders running img correctly with custom dark backgrou
         "sizes": Object {
           "contentMaxWidth": "46rem",
           "full": "100%",
-          "headerHeight": "3.5rem",
+          "headerHeight": "2.875rem",
           "sidebar": "21rem",
         },
         "spacing": Object {
@@ -3539,7 +3539,7 @@ exports[`Tooltip element renders running img correctly with custom light backgro
       "sizes": Object {
         "contentMaxWidth": "46rem",
         "full": "100%",
-        "headerHeight": "3.5rem",
+        "headerHeight": "2.875rem",
         "sidebar": "21rem",
       },
       "spacing": Object {
@@ -3947,7 +3947,7 @@ exports[`Tooltip element renders running img correctly with custom light backgro
         "sizes": Object {
           "contentMaxWidth": "46rem",
           "full": "100%",
-          "headerHeight": "3.5rem",
+          "headerHeight": "2.875rem",
           "sidebar": "21rem",
         },
         "spacing": Object {
@@ -6702,7 +6702,7 @@ exports[`Tooltip element renders running img correctly with darkTheme 1`] = `
       "sizes": Object {
         "contentMaxWidth": "46rem",
         "full": "100%",
-        "headerHeight": "3.5rem",
+        "headerHeight": "2.875rem",
         "sidebar": "21rem",
       },
       "spacing": Object {
@@ -7110,7 +7110,7 @@ exports[`Tooltip element renders running img correctly with darkTheme 1`] = `
         "sizes": Object {
           "contentMaxWidth": "46rem",
           "full": "100%",
-          "headerHeight": "3.5rem",
+          "headerHeight": "2.875rem",
           "sidebar": "21rem",
         },
         "spacing": Object {
@@ -9865,7 +9865,7 @@ exports[`Tooltip element renders running img correctly with lightTheme 1`] = `
       "sizes": Object {
         "contentMaxWidth": "46rem",
         "full": "100%",
-        "headerHeight": "3.5rem",
+        "headerHeight": "2.875rem",
         "sidebar": "21rem",
       },
       "spacing": Object {
@@ -10273,7 +10273,7 @@ exports[`Tooltip element renders running img correctly with lightTheme 1`] = `
         "sizes": Object {
           "contentMaxWidth": "46rem",
           "full": "100%",
-          "headerHeight": "3.5rem",
+          "headerHeight": "2.875rem",
           "sidebar": "21rem",
         },
         "spacing": Object {
