@@ -360,6 +360,7 @@ exports[`Tooltip element renders running img correctly with custom dark backgrou
       },
       "lineHeights": Object {
         "base": 1.6,
+        "menuItem": 2,
         "none": 1,
         "normal": "normal",
         "table": 1.5,
@@ -768,6 +769,7 @@ exports[`Tooltip element renders running img correctly with custom dark backgrou
         },
         "lineHeights": Object {
           "base": 1.6,
+          "menuItem": 2,
           "none": 1,
           "normal": "normal",
           "table": 1.5,
@@ -3523,6 +3525,7 @@ exports[`Tooltip element renders running img correctly with custom light backgro
       },
       "lineHeights": Object {
         "base": 1.6,
+        "menuItem": 2,
         "none": 1,
         "normal": "normal",
         "table": 1.5,
@@ -3931,6 +3934,7 @@ exports[`Tooltip element renders running img correctly with custom light backgro
         },
         "lineHeights": Object {
           "base": 1.6,
+          "menuItem": 2,
           "none": 1,
           "normal": "normal",
           "table": 1.5,
@@ -6686,6 +6690,7 @@ exports[`Tooltip element renders running img correctly with darkTheme 1`] = `
       },
       "lineHeights": Object {
         "base": 1.6,
+        "menuItem": 2,
         "none": 1,
         "normal": "normal",
         "table": 1.5,
@@ -7094,6 +7099,7 @@ exports[`Tooltip element renders running img correctly with darkTheme 1`] = `
         },
         "lineHeights": Object {
           "base": 1.6,
+          "menuItem": 2,
           "none": 1,
           "normal": "normal",
           "table": 1.5,
@@ -9849,6 +9855,7 @@ exports[`Tooltip element renders running img correctly with lightTheme 1`] = `
       },
       "lineHeights": Object {
         "base": 1.6,
+        "menuItem": 2,
         "none": 1,
         "normal": "normal",
         "table": 1.5,
@@ -10257,6 +10264,7 @@ exports[`Tooltip element renders running img correctly with lightTheme 1`] = `
         },
         "lineHeights": Object {
           "base": 1.6,
+          "menuItem": 2,
           "none": 1,
           "normal": "normal",
           "table": 1.5,
