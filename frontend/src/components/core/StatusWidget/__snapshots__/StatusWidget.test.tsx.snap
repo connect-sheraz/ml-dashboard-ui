@@ -408,6 +408,7 @@ exports[`Tooltip element renders running img correctly with custom dark backgrou
         "popupMenu": 1000040,
         "sidebar": 100,
         "sidebarMobile": 1000030,
+        "tablePortal": 1000110,
       },
     }
   }
@@ -819,6 +820,7 @@ exports[`Tooltip element renders running img correctly with custom dark backgrou
           "popupMenu": 1000040,
           "sidebar": 100,
           "sidebarMobile": 1000030,
+          "tablePortal": 1000110,
         },
       }
     }
@@ -3577,6 +3579,7 @@ exports[`Tooltip element renders running img correctly with custom light backgro
         "popupMenu": 1000040,
         "sidebar": 100,
         "sidebarMobile": 1000030,
+        "tablePortal": 1000110,
       },
     }
   }
@@ -3988,6 +3991,7 @@ exports[`Tooltip element renders running img correctly with custom light backgro
           "popupMenu": 1000040,
           "sidebar": 100,
           "sidebarMobile": 1000030,
+          "tablePortal": 1000110,
         },
       }
     }
@@ -6746,6 +6750,7 @@ exports[`Tooltip element renders running img correctly with darkTheme 1`] = `
         "popupMenu": 1000040,
         "sidebar": 100,
         "sidebarMobile": 1000030,
+        "tablePortal": 1000110,
       },
     }
   }
@@ -7157,6 +7162,7 @@ exports[`Tooltip element renders running img correctly with darkTheme 1`] = `
           "popupMenu": 1000040,
           "sidebar": 100,
           "sidebarMobile": 1000030,
+          "tablePortal": 1000110,
         },
       }
     }
@@ -9915,6 +9921,7 @@ exports[`Tooltip element renders running img correctly with lightTheme 1`] = `
         "popupMenu": 1000040,
         "sidebar": 100,
         "sidebarMobile": 1000030,
+        "tablePortal": 1000110,
       },
     }
   }
@@ -10326,6 +10333,7 @@ exports[`Tooltip element renders running img correctly with lightTheme 1`] = `
           "popupMenu": 1000040,
           "sidebar": 100,
           "sidebarMobile": 1000030,
+          "tablePortal": 1000110,
         },
       }
     }
