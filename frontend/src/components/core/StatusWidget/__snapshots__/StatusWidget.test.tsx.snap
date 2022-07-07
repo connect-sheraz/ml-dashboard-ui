@@ -383,6 +383,7 @@ exports[`Tooltip element renders running img correctly with custom dark backgrou
         "sidebarTopSpace": "6rem",
       },
       "spacing": Object {
+        "fourXL": "4rem",
         "halfSmFont": "7px",
         "lg": "1rem",
         "md": "0.75rem",
@@ -795,6 +796,7 @@ exports[`Tooltip element renders running img correctly with custom dark backgrou
           "sidebarTopSpace": "6rem",
         },
         "spacing": Object {
+          "fourXL": "4rem",
           "halfSmFont": "7px",
           "lg": "1rem",
           "md": "0.75rem",
@@ -3554,6 +3556,7 @@ exports[`Tooltip element renders running img correctly with custom light backgro
         "sidebarTopSpace": "6rem",
       },
       "spacing": Object {
+        "fourXL": "4rem",
         "halfSmFont": "7px",
         "lg": "1rem",
         "md": "0.75rem",
@@ -3966,6 +3969,7 @@ exports[`Tooltip element renders running img correctly with custom light backgro
           "sidebarTopSpace": "6rem",
         },
         "spacing": Object {
+          "fourXL": "4rem",
           "halfSmFont": "7px",
           "lg": "1rem",
           "md": "0.75rem",
@@ -6725,6 +6729,7 @@ exports[`Tooltip element renders running img correctly with darkTheme 1`] = `
         "sidebarTopSpace": "6rem",
       },
       "spacing": Object {
+        "fourXL": "4rem",
         "halfSmFont": "7px",
         "lg": "1rem",
         "md": "0.75rem",
@@ -7137,6 +7142,7 @@ exports[`Tooltip element renders running img correctly with darkTheme 1`] = `
           "sidebarTopSpace": "6rem",
         },
         "spacing": Object {
+          "fourXL": "4rem",
           "halfSmFont": "7px",
           "lg": "1rem",
           "md": "0.75rem",
@@ -9896,6 +9902,7 @@ exports[`Tooltip element renders running img correctly with lightTheme 1`] = `
         "sidebarTopSpace": "6rem",
       },
       "spacing": Object {
+        "fourXL": "4rem",
         "halfSmFont": "7px",
         "lg": "1rem",
         "md": "0.75rem",
@@ -10308,6 +10315,7 @@ exports[`Tooltip element renders running img correctly with lightTheme 1`] = `
           "sidebarTopSpace": "6rem",
         },
         "spacing": Object {
+          "fourXL": "4rem",
           "halfSmFont": "7px",
           "lg": "1rem",
           "md": "0.75rem",
