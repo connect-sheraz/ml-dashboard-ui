@@ -20,6 +20,9 @@ url = "https://www.w3schools.com/html/mov_bbb.mp4"
 file = requests.get(url).content
 st.video(file)
 
-# Test start time with widget
+# Test start time with video
 timestamp = st.number_input("Start Time (in seconds)", min_value=0, value=6)
 st.video(url, start_time=int(timestamp))
+
+# Test local file with video
+st.video("video_test_assets/sintel-short.mp4", start_time=17)
